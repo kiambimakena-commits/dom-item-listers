@@ -12,3 +12,7 @@ const header = document.getElementById('header-title');
 header.textContent = 'My Shopping List';
 
 header.style.backgroundColor = 'navy';
+
+const addItemsHeading = document.querySelector('#main h2');
+
+addItemsHeading.innerHTML = 'Add <strong>new</strong> items';
