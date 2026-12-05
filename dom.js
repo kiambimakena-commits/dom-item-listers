@@ -10,3 +10,5 @@ document.title = "My Shopping List";
 const header = document.getElementById('header-title');
 
 header.textContent = 'My Shopping List';
+
+header.style.backgroundColor = 'navy';
