@@ -16,3 +16,7 @@ header.style.backgroundColor = 'navy';
 const addItemsHeading = document.querySelector('#main h2');
 
 addItemsHeading.innerHTML = 'Add <strong>new</strong> items';
+header.innerHTML = 'My List <span style="display:none">(secret)</span>';
+
+console.log('textContent:', header.textContent);
+console.log('innerText:', header.innerText);
