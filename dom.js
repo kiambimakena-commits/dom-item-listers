@@ -5,3 +5,4 @@
 console.log('dom.js is connected!');
 console.log(window.location.href);
 console.log(document.querySelector('form'));
+document.title = "My Shopping List";
